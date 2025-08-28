@@ -27,3 +27,15 @@ MANXPOWER offers excellent customer support, assisting buyers with product selec
 If you’re looking for reliable, accurate, and durable pressure gauges, MANXPOWER is your go-to brand. Its unwavering commitment to quality and innovation makes it a trusted partner in ensuring safety and operational excellence. With MANXPOWER, you’re not just buying a <a href="https://manximpex.com/fire-extinguisher-accessories-2/" title="pressure gauge" alt"pressure gauge" <a>pressure gauge</a> —you’re investing in precision, safety, and peace of mind.
 <h3>About us:</h3>
 Manx Impex, an ISO 9001:2015 certified company, established in 2015 is a partnership firm located in the heart of Delhi. We have earned an excellent name as a firm since we have started, and our drive to serve our customers helps us achieve greater heights every day. We supply/distribute our products to numerous businesses as well as customers in different parts of India, and we are constantly trying to increase our supply.<br>
+<h3>Get in touch with us:</h3>
+<li>For order, https://manximpex.com/fire-extinguisher-accessories-2/ </li><br>
+<li>E-mail: info@manximpex.com </li><br>
+<li>Contact number: +91- 7428115550, +91- 7428115550.</li><br>
+<li>Address: 3963/9, Ground Floor, City Market, Ajmeri Gate, Delhi 110006.</li><br>
+<h3>Follow us on:</h3>
+<li>Instagram: https://www.instagram.com/manximpex/ </li><br>
+<li><b>Facebook: https://www.facebook.com/manximpex/ </b></li><br>
+<li>LinkedIn: https://in.linkedin.com/company/manx-impex </li><br>
+<li>Pinterest: https://in.pinterest.com/manximpex/ </li><br>
+<h3>People also searches:</h3>
+<a href="https://manximpex.com/fire-extinguishing-agents/" title="ABC Powder" alt"ABC Powder" <a>ABC Powder</a> | <a href="https://manximpex.com/product/500-gm-abc-type-fire-extinguisher/" title="Home fire extinguisher" alt"Home fire extinguisher" <a>Home fire extinguisher</a> | <a href="https://manximpex.com/product/gas-detector/" title="Gas indicator" alt"Gas Indicator" <a>Gas Indicator</a> | <a href="https://manximpex.com/product/two-way-breeching-inlet/" title="2 way breeching inlet" alt"2 way breeching inlet" <a>2 way breeching inlet</a> | <a href="https://manximpex.com/" title="fire safety products" alt"Fire safety products" <a>Fire safety Products</a>
